@@ -50,6 +50,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('gettid: 1'),
     ('vendor/lib/libllvm-qcom.so', 'vendor/lib64/libllvm-qcom.so'): blob_fixup()
         .patch_file('blob-patches/libllvm-qcom.py'),
+    'vendor/lib/libqcodec2_utils.so': blob_fixup()
+        .patch_file('blob-patches/libqcodec2_utils.py'),
     'vendor/lib64/mediadrm/libwvdrmengine.so': blob_fixup()
         .add_needed('libcrypto_shim.so'),
     ('vendor/lib64/libdpps.so', 'vendor/lib64/libsnapdragoncolor-manager.so'): blob_fixup()
