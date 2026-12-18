@@ -287,7 +287,7 @@ vendor/lib/libc2d30_bltlib.so
 vendor/lib/libgpudataproducer.so
 vendor/lib/libgsl.so
 vendor/lib/libllvm-glnext.so
-vendor/lib/libllvm-qcom.so
+vendor/lib/libllvm-qcom.so|01afd4f1a88d6fcd4e2123aa2e13add8ad4339fc|2b85d4177c83b1f1535db8dc3093d40a4042c3ef
 vendor/lib64/egl/eglSubDriverAndroid.so
 vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so
 vendor/lib64/egl/libGLESv1_CM_adreno.so
@@ -304,7 +304,7 @@ vendor/lib64/libc2d30_bltlib.so
 vendor/lib64/libgpudataproducer.so
 vendor/lib64/libgsl.so
 vendor/lib64/libllvm-glnext.so
-vendor/lib64/libllvm-qcom.so
+vendor/lib64/libllvm-qcom.so|f6af31fb74163e3341918c861bece94b8feecc08|a06221e606e3452fe8e73f12ec65f18df8d32b13
 
 # Graphics (Vulkan) - from XQ-DC54
 vendor/lib/hw/vulkan.adreno.so
