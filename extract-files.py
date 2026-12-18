@@ -36,6 +36,8 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/WfdCommon.patch'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
+    'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
+        .add_needed('libqcodec2_vp8_mpeg2_shim.so'),
     'vendor/etc/msm_irqbalance.conf': blob_fixup()
         .regex_replace('IGNORED_IRQ=19,21,39', 'IGNORED_IRQ=19,21,38'),
     'vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc': blob_fixup()
